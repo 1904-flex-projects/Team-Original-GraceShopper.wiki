@@ -1,7 +1,7 @@
 Welcome to the Team-Original-GraceShopper wiki! 
 
 Check off what is done: " ✓ "
-
+```
 Tier 1: MVP Shopping Experience 
 
 [ ] Two roles:  guests (not signed in) and users (signed in)
@@ -11,7 +11,7 @@ Tier 1: MVP Shopping Experience
 [ ] Checkout (submit order)
 [ ] Backend data validations
 [ ] Rudiments of security
-
+```
 Tier 2: E-Commerce Essentials 
 
 [ ] Continuous Integration / Continuous Development (CI / CD)
