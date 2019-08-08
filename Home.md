@@ -4,22 +4,22 @@ Check off what is done: " ✓ "
 ```
 Tier 1: MVP Shopping Experience 
 
-[ ] Two roles:  guests (not signed in) and users (signed in)
-[ ] Deployed (online)
-[ ] See all products
-[ ] Add to cart / edit cart
+[✓] Two roles:  guests (not signed in) and users (signed in)
+[✓] Deployed (online)
+[✓] See all products
+[✓] Add to cart / edit cart
 [ ] Checkout (submit order)
-[ ] Backend data validations
-[ ] Rudiments of security
+[✓] Backend data validations
+[✓] Rudiments of security
 ```
 ```
 Tier 2: E-Commerce Essentials 
 
-[ ] Continuous Integration / Continuous Development (CI / CD)
+[✓] Continuous Integration / Continuous Development (CI / CD)
 [ ] Really nice UI/ UX design
-[ ] Carts persist in database (can load cart on a new browser)
+[✓] Carts persist in database (can load cart on a new browser)
 [ ] Order history (users can see theirs, including historic cost)
-[ ] User Profile (viewable, users can edit contact info / other data)
+[✓] User Profile (viewable, users can edit contact info / other data)
 [ ] Accept payment (Stripe, Paypal / Venmo / Braintree, Bitcoin)
 [ ] Admin page (edit products, manage users)
 [ ] OAuth
