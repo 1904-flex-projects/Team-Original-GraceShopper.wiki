@@ -12,6 +12,7 @@ Tier 1: MVP Shopping Experience
 [ ] Backend data validations
 [ ] Rudiments of security
 ```
+```
 Tier 2: E-Commerce Essentials 
 
 [ ] Continuous Integration / Continuous Development (CI / CD)
@@ -22,7 +23,8 @@ Tier 2: E-Commerce Essentials
 [ ] Accept payment (Stripe, Paypal / Venmo / Braintree, Bitcoin)
 [ ] Admin page (edit products, manage users)
 [ ] OAuth
-
+```
+```
 Tier 3: Extra Features & Flair 
 
 [ ] Inventory tracking and management
@@ -40,7 +42,8 @@ Tier 3: Extra Features & Flair
 [ ] Promo codes
 [ ] Wishlists
 [ ] Social media integrations
-
+```
+```
 Tier 4: S Tier 
 
 [ ] Internationalization (i18n)
@@ -50,3 +53,4 @@ Tier 4: S Tier
 [ ] Multi-tenancy: 
 •White labelling 
 [ ] Surprise us
+```
