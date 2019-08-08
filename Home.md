@@ -18,7 +18,7 @@ Tier 2: E-Commerce Essentials
 [ ✓ ] Continuous Integration / Continuous Development (CI / CD)
 [ ] Really nice UI/ UX design
 [ ✓ ] Carts persist in database (can load cart on a new browser)
-[ ] Order history (users can see theirs, including historic cost)
+[ ✓ ] Order history (users can see theirs, including historic cost)
 [ ✓ ] User Profile (viewable, users can edit contact info / other data)
 [ ] Accept payment (Stripe, Paypal / Venmo / Braintree, Bitcoin)
 [ ] Admin page (edit products, manage users)
