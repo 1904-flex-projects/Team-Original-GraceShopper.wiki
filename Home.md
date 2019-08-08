@@ -1,10 +1,10 @@
 Welcome to the Team-Original-GraceShopper wiki! 
 
-Check off what is done: " ![](https://previews.123rf.com/images/vivat191192/vivat1911921511/vivat191192151100123/48744191-check-in-circle-green-colored-on-white-background.jpg) "
+Check off what is done: " ✓ "
 ```
 Tier 1: MVP Shopping Experience 
 
-[✓] Two roles:  guests (not signed in) and users (signed in)
+[**✓**] Two roles:  guests (not signed in) and users (signed in)
 [✓] Deployed (online)
 [✓] See all products
 [✓] Add to cart / edit cart
