@@ -1,6 +1,6 @@
 Welcome to the Team-Original-GraceShopper wiki! 
 
-Check off what is done: " ✓ "
+Check off what is done: " ![](https://previews.123rf.com/images/vivat191192/vivat1911921511/vivat191192151100123/48744191-check-in-circle-green-colored-on-white-background.jpg) "
 ```
 Tier 1: MVP Shopping Experience 
 
