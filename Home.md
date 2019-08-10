@@ -2,13 +2,13 @@ Welcome to the Team-Original-GraceShopper wiki!
 
 Check off what is done: " ✓ "
 ```
-Tier 1: MVP Shopping Experience 
+Tier 1: MVP Shopping Experience ✓✓✓
 
 [ ✓ ] Two roles:  guests (not signed in) and users (signed in)
 [ ✓ ] Deployed (online)
 [ ✓ ] See all products
 [ ✓ ] Add to cart / edit cart
-[ ] Checkout (submit order)
+[ ✓ ] Checkout (submit order)
 [ ✓ ] Backend data validations
 [ ✓ ] Rudiments of security
 ```
