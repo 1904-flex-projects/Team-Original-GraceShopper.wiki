@@ -21,14 +21,14 @@ Tier 2: E-Commerce Essentials
 [ ✓ ] Order history (users can see theirs, including historic cost)
 [ ✓ ] User Profile (viewable, users can edit contact info / other data)
 [ ] Accept payment (Stripe, Paypal / Venmo / Braintree, Bitcoin)
-[ ] Admin page (edit products, manage users)
+[ ✓ ] Admin page (edit products, manage users)
 [ ] OAuth
 ```
 ```
 Tier 3: Extra Features & Flair 
 
 [ ] Inventory tracking and management
-[ ] Persistent guest cart (front-end storage): •Merge guest / user carts upon login
+[ ✓ ] Persistent guest cart (front-end storage): •Merge guest / user carts upon login
 [ ] Accessibility (a11y): 
 • A11y checklist
 • screen reader friendly
